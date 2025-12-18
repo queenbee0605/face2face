@@ -7,8 +7,8 @@ function App() {
   const localVideoRef = useRef<HTMLVideoElement>(null);
   const remoteVideoRef = useRef<HTMLVideoElement>(null);
   const peerRef = useRef<RTCPeerConnection | null>(null);
-
-  useEffect(() => {
+ 
+   useEffect(() => {
     async function init() {
       const stream = await navigator.mediaDevices.getUserMedia({
         video: true,
